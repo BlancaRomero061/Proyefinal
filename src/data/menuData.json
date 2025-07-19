@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Gordita de chicharrón",
+    "price": "$20",
+    "description": "Una deliciosa gordita rellena de chicharrón prensado."
+  },
+  {
+    "id": 2,
+    "name": "Gordita de picadillo",
+    "price": "$22",
+    "description": "Rellena con carne molida y vegetales."
+  },
+  {
+    "id": 3,
+    "name": "Gordita de deshebrada",
+    "price": "$25",
+    "description": "Carne deshebrada con un toque de sazón especial."
+  },
+  {
+    "id": 4,
+    "name": "Gordita de frijol con queso",
+    "price": "$20",
+    "description": "La combinación clásica de frijoles refritos y queso fresco."
+  },
+  {
+    "id": 5,
+    "name": "Gordita de rajas con queso",
+    "price": "$23",
+    "description": "Rajas de chiles poblanos con queso derretido."
+  },
+  {
+    "id": 6,
+    "name": "Gordita de huevo con jamón",
+    "price": "$22",
+    "description": "Ideal para el desayuno o cualquier momento del día."
+  }
+]

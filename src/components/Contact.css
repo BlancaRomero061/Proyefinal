@@ -1,0 +1,42 @@
+.contact-section {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+
+.contact-section h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.social-links a {
+  margin: 0 15px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #ff6347;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #e55337;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}

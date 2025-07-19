@@ -1,0 +1,43 @@
+.menu-section {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #fcf8f3;
+}
+
+.menu-section h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+}
+
+.menu-item h3 {
+  font-size: 20px;
+  color: #ff6347;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 18px;
+  color: #666;
+  font-weight: bold;
+}
