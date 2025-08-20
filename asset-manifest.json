@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Proyefinal/static/css/main.ab8f6f17.css",
+    "main.js": "/Proyefinal/static/js/main.2ffc06dc.js",
+    "static/media/gorditas.jpg": "/Proyefinal/static/media/gorditas.3ee6977578d900391403.jpg",
+    "index.html": "/Proyefinal/index.html",
+    "main.ab8f6f17.css.map": "/Proyefinal/static/css/main.ab8f6f17.css.map",
+    "main.2ffc06dc.js.map": "/Proyefinal/static/js/main.2ffc06dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ab8f6f17.css",
+    "static/js/main.2ffc06dc.js"
+  ]
+}
