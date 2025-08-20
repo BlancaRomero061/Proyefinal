@@ -4,7 +4,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import Contact from './components/Contact'; // Este es tu componente de contacto
-import NosotrosPage from './pages/NosotrosPage'; // ¡Importa el nuevo componente NosotrosPage!
+import NosotrosPage from './pages/NosotrosPage'; // ¡Importa el nuevo componente Nosotros!
 import './App.css';
 
 function App() {
